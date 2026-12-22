@@ -249,7 +249,7 @@ footer{margin-top:56px;color:var(--dim);font-size:12.5px;text-align:center;line-
       <div class="stat matte"><b id="sRepos">0</b><span>ریپوی گیت‌هاب</span></div>
       <div class="stat matte"><b>۶</b><span>قالب پرامپت</span></div>
     </div>
-    <p class="upd"><span class="live"></span>به‌روزرسانی: ۳۰ آذر ۱۴۰۵</p>
+    <p class="upd"><span class="live"></span>به‌روزرسانی: ۱ دی ۱۴۰۵</p>
   </div>
   <div class="scene" aria-hidden="true">
     <div class="stack">
@@ -332,7 +332,7 @@ footer{margin-top:56px;color:var(--dim);font-size:12.5px;text-align:center;line-
   <div class="tpls" id="tpls"></div>
 </section>
 
-<footer>آخرین به‌روزرسانی صفحه: <b>۳۰ آذر ۱۴۰۵</b> · ۳۶ اسکیل تازه (digiato-templates، presenter-fx، btc-gold-explainer، split-screen، map-3d و…)<br>مسیر نصب: <code>~/.claude/skills</code> · اسکیل‌های «محلی» روی سیستم خودت ساخته شدن و گیت‌هاب ندارن · اسکیل‌های «کودکس» فقط توی کودکس نصبن</footer>
+<footer>آخرین به‌روزرسانی صفحه: <b>۱ دی ۱۴۰۵</b> · ۳۶ اسکیل تازه (digiato-templates، presenter-fx، btc-gold-explainer، split-screen، map-3d و…)<br>مسیر نصب: <code>~/.claude/skills</code> · اسکیل‌های «محلی» و «کودکس» رو خودمون ساختیم؛ متن کاملشون با دکمه‌ی «خوندن» و فایلشون با دکمه‌ی «دانلود» همین‌جاست · نصب روی یه سیستم دیگه: <a href="skills/INSTALL.txt">راهنما و لینک همه</a> · <a href="skills/index.json">فهرست برای هوش مصنوعی</a></footer>
 </div>
 <div class="toast" id="toast" role="status">کپی شد</div>
 
@@ -649,7 +649,8 @@ const S=[
  ["shape-shift","edit","مچ‌کات بین چیزهای گرد که دقیقاً روی هم می‌افتن؛ گوینده پایین می‌مونه.","AN6"],
  ["visual-notes","edit","تصویر بالای گوینده از نمای کامل می‌ره روی یه جزئیات مهم.","AN6"],
  ["presenter-layouts","edit","سه چیدمان دقیق برای ریل مجری‌دار با اندازه‌ی پیکسلی، جای لوگو و زیرنویس.",null,"c"],
- ["asset-cleanup","edit","تمیز کردن عکس و کلیپ: حذف شطرنجی PNG، صاف و بزرگ کردن، و بریدن کلیپ از ثانیه‌ی درست.",null,"c"],
+ ["asset-cleanup","edit","آماده‌سازی عکس و کلیپ با یه ابزار تست‌شده: چک شفافیت، بریدن از بک‌گراند سفید و سیاه، صاف کردن جلد و صفحه، جدا کردن چند شیء، هشدار عکس کوچیک، و بریدن کلیپ از ثانیه‌ی درست.",null,"l"],
+ ["visual-check","edit","چک تصویر قبل از نشون دادن: هر شیء در اندازه‌ی واقعی، پیدا کردن خودکار عکس برعکس و بی‌کیفیت، چیزی که جلوی صورت مجری مونده، متن بیرون‌زده و شیء بریده، طبق قانون‌های خودمون.",null,"l"],
  ["premiere","edit","خروجی لایه‌لایه برای پریمیر: هر موشن، زیرنویس و صدا روی ترک جدا با فایل XML.",null,"c"],
  ["kurzgesagt","anim","سبک Kurzgesagt: فضای سرمه‌ای و بنفش، سیاره‌های تخت درخشان و برچسب گرد.","AN"],
  ["minecraft","anim","سبک ماینکرفت: یه کلبه بلوک‌به‌بلوک ساخته می‌شه، با دود و پنجره‌ی روشن.","AN"],
@@ -757,8 +758,11 @@ const ICON={
 const svg=(k,st="")=>`<svg class="ico" viewBox="0 0 24 24" ${st}>${ICON[k]}</svg>`;
 const I={copy:'<svg class="ico" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>',
  git:'<svg class="ico" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>',
+ read:'<svg class="ico" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg>',
+ down:'<svg class="ico" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>',
  plus:'<svg class="ico" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
  check:'<svg class="ico" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'};
+const ZIP=new Set(["scenario-director", "digiato-templates", "smooth-ui-promo", "motion-polish", "soft-transitions", "globe-arcs", "map-3d", "canvas-effects", "persian-captions", "reel-review", "reel-sound", "btc-gold-explainer", "reference-to-prompt", "taste-distillation", "reel-director", "presenter-fx", "presenter-layouts", "asset-cleanup", "premiere", "visual-check"]);
 const HOW=[
  {c:"var(--cyan)",k:"plan",t:"اسکیل چیه؟",p:"یه پوشه با فایل <code>SKILL.md</code> که دستورالعمل یه کار رو داره. کلاد اون رو می‌خونه و طبقش کار می‌کنه."},
  {c:"var(--lime)",k:"remotion",t:"چطور صداش کنم؟",p:"اول پیام بنویس <code>/اسم</code>، یا اسمش رو توی جمله بیار. راه اول دقیق‌تره."},
@@ -779,7 +783,7 @@ function render(){
     html+=`<section class="cat" id="c-${c.id}" style="--c:${c.c}"><div class="cat-head"><span class="tile">${svg(c.id)}</span><div><h2>${c.t}</h2><small>${c.s} · ${FA(items.length)} اسکیل</small></div></div><div class="cards">`;
     for(const [n,,d,rk,b] of items){
       const badge=b==="s"?'<span class="badge b-s">پرکاربرد</span>':b==="w"?'<span class="badge b-w">به کارت نمیاد</span>':b==="l"?'<span class="badge b-l">محلی</span>':b==="c"?'<span class="badge b-l">کودکس</span>':"";
-      const link=rk?`<a class="btn" href="${R[rk]}" target="_blank" rel="noopener">${I.git}گیت‌هاب</a>`:`<span class="btn off">بدون لینک</span>`;
+      const link=rk?`<a class="btn" href="${R[rk]}" target="_blank" rel="noopener">${I.git}گیت‌هاب</a>`:ZIP.has(n)?`<a class="btn" href="https://github.com/mikaeelroghanian-spec/Prompt-generator/blob/main/skills/${n}.md" target="_blank" rel="noopener">${I.read}خوندن</a><a class="btn" href="skills/${n}.zip" download>${I.down}دانلود</a>`:`<span class="btn off">بدون لینک</span>`;
       const on=picked.has(n);
       html+=`<article class="card" style="--c:${c.c}"><div class="top"><span class="dotc"></span><span class="name">/${n}</span>${badge}</div><p class="desc">${d}</p>
       <div class="acts"><button class="btn ${on?"on":""}" data-add="${n}" aria-pressed="${on}">${on?I.check+"اضافه شد":I.plus+"افزودن"}</button>
