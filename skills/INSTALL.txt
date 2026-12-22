@@ -1,36 +1,71 @@
-LOCAL SKILLS OF THE DIGIATO SKILL ATLAS
+OUR OWN SKILLS (20) - DIGIATO SKILL ATLAS
 
-These 20 skills were made by hand and have no other repository. Each zip holds one folder with a SKILL.md and all its scripts and templates.
-
-INSTALL
-1. Download every address below.
-2. Unzip each one into your skills folder, so that you get <skills folder>/<name>/SKILL.md
-   Claude Code: ~/.claude/skills     Codex: ~/.codex/skills
-3. Read SKILL.md of a skill before you use it.
+TO READ: open the .md address. It is one file with the complete guide, references and code of the skill. Start with scenario-director.
+TO INSTALL: download the .zip and unzip it into the skills folder, so that you get <skills folder>/<name>/SKILL.md
+  Claude Code: ~/.claude/skills     Codex: ~/.codex/skills
 
 NOTES
 - Paths like C:\claude\... belong to the computer where the skills were made. Use your own project folder, and any Python 3 with numpy, Pillow and opencv-contrib-python.
-- NOT-INCLUDED.md inside a zip lists videos and licensed fonts that were left out.
-- The videos are built with HyperFrames (https://github.com/heygen-com/hyperframes). Start with scenario-director.
+- NOT-INCLUDED.md in a skill lists videos and licensed fonts that were left out.
+- The videos are built with HyperFrames (https://github.com/heygen-com/hyperframes).
 
-FILES
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/scenario-director.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/digiato-templates.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/smooth-ui-promo.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/motion-polish.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/soft-transitions.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/globe-arcs.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/map-3d.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/canvas-effects.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/persian-captions.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-review.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-sound.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/btc-gold-explainer.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reference-to-prompt.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/taste-distillation.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-director.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-fx.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-layouts.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/asset-cleanup.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/premiere.zip
-https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/visual-check.zip
+asset-cleanup
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/asset-cleanup.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/asset-cleanup.zip
+btc-gold-explainer
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/btc-gold-explainer.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/btc-gold-explainer.zip
+canvas-effects
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/canvas-effects.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/canvas-effects.zip
+digiato-templates
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/digiato-templates.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/digiato-templates.zip
+globe-arcs
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/globe-arcs.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/globe-arcs.zip
+map-3d
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/map-3d.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/map-3d.zip
+motion-polish
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/motion-polish.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/motion-polish.zip
+persian-captions
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/persian-captions.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/persian-captions.zip
+premiere
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/premiere.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/premiere.zip
+presenter-fx
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/presenter-fx.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-fx.zip
+presenter-layouts
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/presenter-layouts.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-layouts.zip
+reel-director
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/reel-director.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-director.zip
+reel-review
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/reel-review.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-review.zip
+reel-sound
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/reel-sound.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-sound.zip
+reference-to-prompt
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/reference-to-prompt.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reference-to-prompt.zip
+scenario-director
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/scenario-director.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/scenario-director.zip
+smooth-ui-promo
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/smooth-ui-promo.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/smooth-ui-promo.zip
+soft-transitions
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/soft-transitions.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/soft-transitions.zip
+taste-distillation
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/taste-distillation.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/taste-distillation.zip
+visual-check
+  read: https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/visual-check.md
+  zip:  https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/visual-check.zip

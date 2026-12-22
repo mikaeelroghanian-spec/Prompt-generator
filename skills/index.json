@@ -1,125 +1,127 @@
 {
- "install": "Unzip each file into your skills folder (Claude Code: ~/.claude/skills, Codex: ~/.codex/skills). Every zip holds one folder with SKILL.md.",
+ "read": "Open the 'read' address of a skill: one markdown file with its full guide, references and code.",
+ "install": "Unzip each 'zip' into the skills folder (Claude Code: ~/.claude/skills, Codex: ~/.codex/skills).",
+ "start_with": "scenario-director",
  "skills": [
   {
-   "name": "scenario-director",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/scenario-director.zip",
-   "mb": 0.05,
-   "left_out": 0
-  },
-  {
-   "name": "digiato-templates",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/digiato-templates.zip",
-   "mb": 2.04,
-   "left_out": 6
-  },
-  {
-   "name": "smooth-ui-promo",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/smooth-ui-promo.zip",
-   "mb": 0.0,
-   "left_out": 0
-  },
-  {
-   "name": "motion-polish",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/motion-polish.zip",
-   "mb": 0.0,
-   "left_out": 0
-  },
-  {
-   "name": "soft-transitions",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/soft-transitions.zip",
-   "mb": 2.53,
-   "left_out": 4
-  },
-  {
-   "name": "globe-arcs",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/globe-arcs.zip",
-   "mb": 3.34,
-   "left_out": 3
-  },
-  {
-   "name": "map-3d",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/map-3d.zip",
-   "mb": 0.33,
-   "left_out": 2
-  },
-  {
-   "name": "canvas-effects",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/canvas-effects.zip",
-   "mb": 3.58,
-   "left_out": 1
-  },
-  {
-   "name": "persian-captions",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/persian-captions.zip",
-   "mb": 0.0,
-   "left_out": 0
-  },
-  {
-   "name": "reel-review",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-review.zip",
-   "mb": 0.0,
-   "left_out": 0
-  },
-  {
-   "name": "reel-sound",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-sound.zip",
-   "mb": 0.0,
-   "left_out": 0
+   "name": "asset-cleanup",
+   "description": "Prepare the user's images and clips for a reel with one tested tool instead of new code each time - check real or fake transparency, cut an object off a white or black background, split several objects in one image, straighten a photographed book cover, page or screen, sharpen, flatten, and warn when a file is too small, then look at everything on the video's real background. Also finds and cuts the right seconds of a clip. Use whenever the user sends images or clips for a video, for «این عکس رو تمیز کن», «بک‌گراندشو بردار», «صافش کن», «کیفیت نداره», or when an image has a painted grey-white checkerboard.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/asset-cleanup.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/asset-cleanup.zip"
   },
   {
    "name": "btc-gold-explainer",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/btc-gold-explainer.zip",
-   "mb": 0.01,
-   "left_out": 8
+   "description": "Build a dark-gold crypto/security explainer reel in HyperFrames in the exact motion language of the measured reference (4669088_0.mp4) - a 3D gold Bitcoin coin as the main character (falls, shatters, rides the price chart), one continuous world with only 3-5 hard cuts, vertical whip-blur transitions, objects that recede flat onto a dot-lattice floor and stay, crisp rebuilt tweet/source cards with a rolling date, a self-built TradingView-style chart on a tilted glass panel, and a crash sequence where the coin falls with the candles while a red % counter, zoom-out time bracket and liquidation streaks play. Captions top-centre, word-by-word, key word in a blue Figma-style selection box. Use for /btc-gold-explainer, Bitcoin / crypto / encryption / quantum / AI-security explainers, \"like the bitcoin coin video\".",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/btc-gold-explainer.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/btc-gold-explainer.zip"
   },
   {
-   "name": "reference-to-prompt",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reference-to-prompt.zip",
-   "mb": 0.0,
-   "left_out": 0
+   "name": "canvas-effects",
+   "description": "Procedural canvas effects for explainer reels, driven by the HyperFrames timeline and proven in approved Digiato reels - lightning (stepped leader, branches, return strokes, flashes inside clouds), an electric current that flows exactly over a real object's lines with a soft front, rain, dark clouds, crackle, and noise waves that enter a device and leave it silent. Use when a reel explains a physical process (electricity, sound, signals, weather) or needs an effect that follows a real object's outline.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/canvas-effects.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/canvas-effects.zip"
   },
   {
-   "name": "taste-distillation",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/taste-distillation.zip",
-   "mb": 0.07,
-   "left_out": 0
+   "name": "digiato-templates",
+   "description": "Digiato's own tested HyperFrames base for vertical reels (1080x1920). Six approved themes - light (white + glass logo petals), navy (deep navy studio with one logical top light), black (blue-to-black with a light ring), mono (black and white halftone field), paper (white paper texture + black/blue ink, for science explainers), glass (living blue mesh + frosted glass) - all with the Digiato logo untouched, the brand lockup \"دیجیاتو / رسانه نسل فردا\" in the top band, a word-by-word Persian caption in the lower third, and animated top/bottom bands. Theme names: سپید, استودیو, شفق, نقطه, جوهر, موج. Use it as the starting point for EVERY Digiato video, for /digiato-templates, \"قالب دیجیاتو\", \"تم دیجیاتو\", or when a new reel needs a background, environment, lockup or caption style.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/digiato-templates.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/digiato-templates.zip"
   },
   {
-   "name": "reel-director",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-director.zip",
-   "mb": 0.03,
-   "left_out": 0
+   "name": "globe-arcs",
+   "description": "Realistic navy 3D dotted globe for HyperFrames (three.js) - continents as halftone land dots from real Natural Earth data, lit and night sides, thin pale atmosphere rim, orange great-circle arcs that draw themselves from an origin city with glowing heads and landing rings, city labels (Persian or English), a counting headline, plus optional satellites on orbits sending signal beams to a ground point. Use for /globe-arcs, \"3D globe, routes arc between cities\", world maps with arcs, GPS / satellite / orbit scenes, \"orders shipped to N countries\".",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/globe-arcs.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/globe-arcs.zip"
   },
   {
-   "name": "presenter-fx",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-fx.zip",
-   "mb": 5.85,
-   "left_out": 27
+   "name": "map-3d",
+   "description": "Apple-Maps-style 3D city navigation for HyperFrames (three.js) built from REAL OpenStreetMap streets of any city (Tehran by default) - white extruded buildings with window rows and a warm ground-floor band, wide light roads with lane dashes, round street trees, moving cars, soft shadows, a blue route that shows only ahead of a blue location dot with a heading arrow, a camera that flies with the dot, destination pin with label, black turn banner, place card, optional red error circle. Use for /map-3d, /map-route style shots, navigation, GPS, \"route to a cafe\", city maps in a film.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/map-3d.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/map-3d.zip"
   },
   {
-   "name": "presenter-layouts",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-layouts.zip",
-   "mb": 0.0,
-   "left_out": 0
+   "name": "motion-polish",
+   "description": "The polish bar that makes a Digiato presenter reel look finished and not templated - glass chips and cards (without backdrop-filter), blur-in entrances and blur-out exits, everything breathing after it lands, punch-ins on the presenter, one hero per scene, and the retention rule that something changes on screen every 2.5-3.5 s. Use when building or reviewing motion over a presenter, or when the user says it looks cheap, static, cluttered or \"like slides\".",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/motion-polish.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/motion-polish.zip"
   },
   {
-   "name": "asset-cleanup",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/asset-cleanup.zip",
-   "mb": 0.01,
-   "left_out": 0
+   "name": "persian-captions",
+   "description": "Word-by-word Persian captions for Digiato presenter reels - the exact words of the script (never Whisper's spelling) timed from the Whisper transcript with scripts/align_captions.py, grouped into short captions, styled white with a soft shadow and one key word in a blue pill, placed at chest height and never over a clip, the face or the lockup; also writes the SRT for Premiere. Use whenever a reel needs captions or subtitles, or the user says a caption word is wrong.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/persian-captions.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/persian-captions.zip"
   },
   {
    "name": "premiere",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/premiere.zip",
-   "mb": 0.33,
-   "left_out": 3
+   "description": "Deliver a finished HyperFrames reel as a layered Adobe Premiere Pro project the user can open and edit - the presenter's original file on V1, each motion group as a transparent ProRes 4444 MOV, the lockup and the captions on their own tracks (plus an SRT), and the voice, music and effects on separate audio tracks, all placed by one FCP7 XML (File > Import). Use when the user asks for \"خروجی پریمیر\", \"پروژه‌ی پریمیر\", \"لایه‌لایه\", a Premiere/XML export, or wants to edit the reel further in Premiere. Also read it BEFORE building any reel that will need this export, because the composition must be built in layer groups.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/premiere.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/premiere.zip"
+  },
+  {
+   "name": "presenter-fx",
+   "description": "Edit a talking-head (presenter) clip into a high-end Instagram reel in HyperFrames with 24 tested effects learned from five reference edits - matte flash-in, words on a 3D arc, a big word behind the head that dissolves into dust, two-voice word-by-word captions, neon word that lights the room, whip cuts, face-tracking HUD, counters, paper-cut silhouette with brush strokes, background swaps, outline with text along the body, typewriter + selection box, floating cards, light streaks, holographic bars, chrome-bar curtain, kinetic type card, iris, gold 3D flip, logo pop - plus the TECH DRIVE car templates (logo zoom-through, price gauge / before-after card, neon price chart). Use for /presenter-fx, «افکت مجری», «ادیت مجری مثل اون ویدیوها», TECH DRIVE presenter videos, or any presenter reel that should look like the reference edits.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/presenter-fx.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-fx.zip"
+  },
+  {
+   "name": "presenter-layouts",
+   "description": "The three screen layouts for Digiato presenter reels (1080x1920) with exact pixel sizes - A the presenter full-frame with overlays beside the head, B a full-motion stage built from the presenter's own wall colours, C a split with a clip or motion on top and the presenter cropped (never cut out) in a rounded panel below - plus the lockup and caption positions and how to measure the wall. Use when planning or building any reel that mixes a talking presenter with motion graphics or clips.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/presenter-layouts.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-layouts.zip"
+  },
+  {
+   "name": "reel-director",
+   "description": "The director's method for a Digiato presenter reel (a person talking to camera, with motion graphics, real clips and soft transitions over the real shot) - from the raw presenter video and script to a measured plan, one strong concept, an asset list, a proven 5-second test, a build spec and a short Persian build prompt. Also says which skills to use for which kind of video. Use when the user sends a new presenter video or script, asks for an idea, a plan, a scenario, a test, or \"پرامپت بده\", or asks which skills fit a video.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/reel-director.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-director.zip"
+  },
+  {
+   "name": "reel-review",
+   "description": "Review a rendered Digiato presenter reel against its build spec and the user's taste, with frame sheets, transition strips and loudness numbers, then write a precise FIX-n.md (each problem with its time and an exact fix in px, seconds, colours and words) plus a \"don't touch\" list and a short Persian prompt for the build chat. Use when the user sends a render, says \"ویدیو رو ببین\", \"نظرت چیه\", \"اینجاش مشکل داره\", or before delivering any reel.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/reel-review.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-review.zip"
+  },
+  {
+   "name": "reel-sound",
+   "description": "The user's sound taste for Digiato presenter reels, done last after the picture is approved - original music with a form (one section per story part, never one repeating loop) about 20 dB under the voice, at most about 12 soft sound effects in one family per action, no booms or risers, a measured mix at -14 LUFS / -1 dBTP, separate stems for Premiere, and 5 moments for the user to check by ear. Use when adding music or sound effects to a reel, or when the user says the sound is annoying, too loud or repetitive.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/reel-sound.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-sound.zip"
+  },
+  {
+   "name": "reference-to-prompt",
+   "description": "Turn a reference video the user sends into one complete, ready-to-paste production prompt (Persian) for a NEW chat - the right installed skills in order, the measured look (LUT, palette, cut rhythm), a scene-by-scene scenario and a timed narration script - so the new chat renders a high-quality video. Use whenever the user drops a video file and asks for a prompt, a scenario, narration, \"شبیه این\", \"پرامپت بده\", or \"with which skills can I make this\".",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/reference-to-prompt.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reference-to-prompt.zip"
+  },
+  {
+   "name": "scenario-director",
+   "description": "The user's own tested method for Digiato and TECH DRIVE reels, from a raw idea, script, narration or presenter video to a finished scenario, a proven short test and a clean hand-off prompt for the build chat or task (folder path + BUILD-SPEC.md + short Persian prompt). Covers angle and hero-object analysis, word-by-word scene tables, layouts with or without presenter, asset lists with ready image prompts, asset cleaning, the test build, checks, the hand-off and the review of renders (FIX files). Use it whenever the user sends a script, voice, presenter footage or an idea and says «بریم برای ساخت ویدیو»، «سناریو»، «ایده بده»، «ببین چیکار میشه کرد»، «پرامپت بده», or asks to plan, scenario-ise or hand off a reel.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/scenario-director.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/scenario-director.zip"
+  },
+  {
+   "name": "smooth-ui-promo",
+   "description": "Build a silky-smooth app / product UI promo in HyperFrames, learned from a measured reference (one continuous camera, no hard cuts, motion blur on every move, blur-focus text, typing with a caret, icon-to-search-bar morphs, cards rising with a 3D tilt, a dashed path the camera follows from card to card, zoom-out to a connected map of cards, everything collapsing into the logo, seamless loop). Optional \"sketch -> result\" split layout. Use for \"نرم و تمیز\", smooth transitions, app/website/product promos, UI walkthroughs, \"like the Google Maps / Drawing to Opus video\".",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/smooth-ui-promo.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/smooth-ui-promo.zip"
+  },
+  {
+   "name": "soft-transitions",
+   "description": "The soft, clean transitions the user approved for Digiato presenter reels, with working HyperFrames/GSAP code - the layer peel (the presenter's frame tilts back into a panel and a clip arrives as a new layer), the reverse, a clip-to-clip crossfade with scale and blur, panel slides, the silent line that opens into a stage, and radial/linear mask reveals (white to notebook). All sit on pauses between sentences. Use when a reel needs transitions between the presenter, motion and clips, or the user asks for \"ترنزیشن نرم و تمیز\".",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/soft-transitions.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/soft-transitions.zip"
+  },
+  {
+   "name": "taste-distillation",
+   "description": "Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stills, screen-blend overlay plates, and a text spec for a generative model. Use when the user wants to capture the look of reference footage, build a repeatable look, mint assets from references, or reproduce someone's grade and pacing.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/taste-distillation.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/taste-distillation.zip"
   },
   {
    "name": "visual-check",
-   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/visual-check.zip",
-   "mb": 0.01,
-   "left_out": 0
+   "description": "Look at a render or snapshot the way the user will, BEFORE showing it to them - every object at 100 %, mirrored or blurry pictures found automatically against the original files, things in front of the presenter's face, text leaving its box, objects cut by the frame or hidden behind another one, all compared with the user's own rules. Use after every snapshot or render and before giving the user any video or frame, and for «چک کن بعد بده», «خودت نگاه کن», «برعکسه», «بی کیفیته», «بیرون زده». It checks the picture's content; video-check measures the file, reel-review writes the FIX list.",
+   "read": "https://raw.githubusercontent.com/mikaeelroghanian-spec/Prompt-generator/main/skills/visual-check.md",
+   "zip": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/visual-check.zip"
   }
  ]
 }
