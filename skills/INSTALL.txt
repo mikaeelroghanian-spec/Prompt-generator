@@ -1,0 +1,36 @@
+LOCAL SKILLS OF THE DIGIATO SKILL ATLAS
+
+These 20 skills were made by hand and have no other repository. Each zip holds one folder with a SKILL.md and all its scripts and templates.
+
+INSTALL
+1. Download every address below.
+2. Unzip each one into your skills folder, so that you get <skills folder>/<name>/SKILL.md
+   Claude Code: ~/.claude/skills     Codex: ~/.codex/skills
+3. Read SKILL.md of a skill before you use it.
+
+NOTES
+- Paths like C:\claude\... belong to the computer where the skills were made. Use your own project folder, and any Python 3 with numpy, Pillow and opencv-contrib-python.
+- NOT-INCLUDED.md inside a zip lists videos and licensed fonts that were left out.
+- The videos are built with HyperFrames (https://github.com/heygen-com/hyperframes). Start with scenario-director.
+
+FILES
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/scenario-director.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/digiato-templates.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/smooth-ui-promo.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/motion-polish.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/soft-transitions.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/globe-arcs.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/map-3d.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/canvas-effects.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/persian-captions.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-review.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-sound.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/btc-gold-explainer.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reference-to-prompt.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/taste-distillation.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-director.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-fx.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-layouts.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/asset-cleanup.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/premiere.zip
+https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/visual-check.zip

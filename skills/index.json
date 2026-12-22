@@ -1,0 +1,125 @@
+{
+ "install": "Unzip each file into your skills folder (Claude Code: ~/.claude/skills, Codex: ~/.codex/skills). Every zip holds one folder with SKILL.md.",
+ "skills": [
+  {
+   "name": "scenario-director",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/scenario-director.zip",
+   "mb": 0.05,
+   "left_out": 0
+  },
+  {
+   "name": "digiato-templates",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/digiato-templates.zip",
+   "mb": 2.04,
+   "left_out": 6
+  },
+  {
+   "name": "smooth-ui-promo",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/smooth-ui-promo.zip",
+   "mb": 0.0,
+   "left_out": 0
+  },
+  {
+   "name": "motion-polish",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/motion-polish.zip",
+   "mb": 0.0,
+   "left_out": 0
+  },
+  {
+   "name": "soft-transitions",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/soft-transitions.zip",
+   "mb": 2.53,
+   "left_out": 4
+  },
+  {
+   "name": "globe-arcs",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/globe-arcs.zip",
+   "mb": 3.34,
+   "left_out": 3
+  },
+  {
+   "name": "map-3d",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/map-3d.zip",
+   "mb": 0.33,
+   "left_out": 2
+  },
+  {
+   "name": "canvas-effects",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/canvas-effects.zip",
+   "mb": 3.58,
+   "left_out": 1
+  },
+  {
+   "name": "persian-captions",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/persian-captions.zip",
+   "mb": 0.0,
+   "left_out": 0
+  },
+  {
+   "name": "reel-review",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-review.zip",
+   "mb": 0.0,
+   "left_out": 0
+  },
+  {
+   "name": "reel-sound",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-sound.zip",
+   "mb": 0.0,
+   "left_out": 0
+  },
+  {
+   "name": "btc-gold-explainer",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/btc-gold-explainer.zip",
+   "mb": 0.01,
+   "left_out": 8
+  },
+  {
+   "name": "reference-to-prompt",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reference-to-prompt.zip",
+   "mb": 0.0,
+   "left_out": 0
+  },
+  {
+   "name": "taste-distillation",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/taste-distillation.zip",
+   "mb": 0.07,
+   "left_out": 0
+  },
+  {
+   "name": "reel-director",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/reel-director.zip",
+   "mb": 0.03,
+   "left_out": 0
+  },
+  {
+   "name": "presenter-fx",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-fx.zip",
+   "mb": 5.85,
+   "left_out": 27
+  },
+  {
+   "name": "presenter-layouts",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/presenter-layouts.zip",
+   "mb": 0.0,
+   "left_out": 0
+  },
+  {
+   "name": "asset-cleanup",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/asset-cleanup.zip",
+   "mb": 0.01,
+   "left_out": 0
+  },
+  {
+   "name": "premiere",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/premiere.zip",
+   "mb": 0.33,
+   "left_out": 3
+  },
+  {
+   "name": "visual-check",
+   "url": "https://mikaeelroghanian-spec.github.io/Prompt-generator/skills/visual-check.zip",
+   "mb": 0.01,
+   "left_out": 0
+  }
+ ]
+}
